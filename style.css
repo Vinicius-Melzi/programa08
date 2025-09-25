@@ -1,0 +1,21 @@
+body{
+    text-align: center;
+    font-size: 1.5rem;
+    background-color: gray;
+    color: aliceblue;
+}
+
+button,input{
+    color: aliceblue;
+    font-size: 1.25rem;
+    text-align: center;
+    background-color: gray;
+    border-radius: 12px;
+    margin-top: 12px;
+}
+
+#resposta{
+    color: aliceblue;
+    font-size: 1.5rem;
+    text-align: center;
+}

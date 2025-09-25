@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <script src="./prog08.js"defer></script>
+    <title>Conversão de Escala</title>
+</head>
+<body>
+    <h1>Sistema para conversão de escala de temperatura para volts no arduino</h1>
+    <br>
+    <label for="tempMaxima">Digite a temperatura máxida da escala:</label>
+    <input type="text" id="tempMaxima"><br>
+
+    <label for="tensaoArduino">Digite a tensão máxima da escala do arduino:
+    </label>
+    <input type="text" id="tensaoArduino"><br>
+
+    <label for="tempSensor">Digite a temperatura do sensor</label>
+    <input type="text" id="tempSensor"><br>
+    <br>
+    <button onclick="principal()">Calcular</button><br><br>
+    <div id="resposta"></div>
+</body>
+</html>
